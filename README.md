@@ -12,7 +12,9 @@ This is a stepping stone and a long term dream game project.
 
 ## Design
 **Title:** Hollow Point Downpour
+
 **Theme:** Contemporary Noir, Dark Fantasy
+
 **Genre:** Arena FPS, Online PvP, Weird Horror
 
 This is a stylized Multiplayer Arena FPS with fast-paced combat and long time-to-kill.
@@ -49,10 +51,12 @@ In short, boomer shooter.
 
 It's worth considering mod support for custom player models and weapon skin replacements. Community made maps should be possible to implement with minimal overhead.
 
-==Notes to self:== 
+### Notes to self: 
+#### Networking
 The most complicated aspect of this game is networking and will require a lot of time to implement.
 The objective goal is to utilize the networking tools provided by the engine and build some level of proficiency. The struggle is the point.
-On storytelling:
+
+#### Storytelling
 As a rule of thumb, the characters and the action comes first, while the backdrop and set pieces are secondary and actual details are hidden within the environments.
 For people who just want to start shooting it shouldn't come as a barrier of entry but for people looking to get invested and find everything there should be something for them too.
 let people walk into a room and decide how much or how little they care. Ones that don't will go through it quickly. Ones that want to explore should have something to look at on the walls and furniture. Ones that want the story should be able to find it behind the desk.
