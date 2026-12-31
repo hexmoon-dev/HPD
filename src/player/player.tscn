@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://uu5t3nienf32"]
+
+[ext_resource type="Script" uid="uid://cfqqf2ajgnl7e" path="res://src/player/player.gd" id="1_hh55k"]
+[ext_resource type="PackedScene" uid="uid://b6ie6gbyadcs1" path="res://src/models/layap/layap.tscn" id="2_rxibo"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1nm8r"]
+radius = 0.3
+height = 1.5999999
+
+[node name="Player" type="CharacterBody3D" unique_id=246276764]
+script = ExtResource("1_hh55k")
+
+[node name="CameraFPS" type="Camera3D" parent="." unique_id=1754826893]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 1.4, 0)
+current = true
+fov = 90.0
+near = 0.13
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=986550488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.79999995, 0)
+shape = SubResource("CapsuleShape3D_1nm8r")
+
+[node name="CameraTPS" type="Camera3D" parent="." unique_id=114411489]
+transform = Transform3D(1, 0, 0, 0, 0.9961947, 0.087155715, 0, -0.087155715, 0.9961947, 0, 1.217675, 1.4161035)
+fov = 90.0
+
+[node name="CameraTPSF" type="Camera3D" parent="." unique_id=402667553]
+transform = Transform3D(-1, 2.990035e-08, -8.215053e-08, 2.262668e-08, 0.9961947, 0.087155715, 8.444391e-08, 0.087155715, -0.9961947, 0, 1.3079998, -1.7878149)
+fov = 90.0
+
+[node name="LayaP" parent="." unique_id=678392063 instance=ExtResource("2_rxibo")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)

@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://cxe2s6d3xayik"]
+
+[ext_resource type="PackedScene" uid="uid://uu5t3nienf32" path="res://src/player/player.tscn" id="1_0stue"]
+[ext_resource type="Script" uid="uid://befalsoem7smr" path="res://src/world/world.gd" id="1_jte2u"]
+[ext_resource type="PackedScene" uid="uid://drxn7s04j8mrw" path="res://src/target/target.tscn" id="2_e2wpx"]
+[ext_resource type="PackedScene" uid="uid://bmj1ncg5qui1s" path="res://src/models/range/range.tscn" id="4_bsf3i"]
+
+[sub_resource type="Gradient" id="Gradient_0stue"]
+offsets = PackedFloat32Array(0.44615385, 0.8076923, 0.8923077, 0.9461538)
+colors = PackedColorArray(0.019607844, 0.050980393, 0.05490196, 1, 0.47523117, 0.28028953, 0.57806206, 1, 0.5276307, 0, 0.12551105, 1, 0.9532078, 0.51360804, 0.12119561, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_jv1vn"]
+noise_type = 4
+frequency = 0.001
+fractal_type = 3
+cellular_distance_function = 3
+cellular_return_type = 3
+domain_warp_enabled = true
+domain_warp_type = 1
+domain_warp_frequency = 0.1
+domain_warp_fractal_type = 2
+domain_warp_fractal_gain = 1.0
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_4x8h8"]
+width = 2048
+height = 2048
+noise = SubResource("FastNoiseLite_jv1vn")
+color_ramp = SubResource("Gradient_0stue")
+seamless = true
+invert = true
+in_3d_space = true
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_easxq"]
+panorama = SubResource("NoiseTexture2D_4x8h8")
+
+[sub_resource type="Sky" id="Sky_xu70c"]
+sky_material = SubResource("PanoramaSkyMaterial_easxq")
+
+[sub_resource type="Environment" id="Environment_1nm8r"]
+background_mode = 2
+sky = SubResource("Sky_xu70c")
+sky_rotation = Vector3(0, 0.09762517, 0)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_1nm8r"]
+
+[node name="World" type="Node3D" unique_id=81039829]
+script = ExtResource("1_jte2u")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=61539691]
+environment = SubResource("Environment_1nm8r")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=709412920]
+transform = Transform3D(-0.059268337, -0.7288535, 0.6820995, 0, 0.68330073, 0.73013705, -0.9982421, 0.043274008, -0.040498096, 0, 153.12595, 0)
+
+[node name="Player" parent="." unique_id=246276764 instance=ExtResource("1_0stue")]
+transform = Transform3D(-1, 0, 2.9802322e-08, 0, 1, 0, -2.9802322e-08, 0, -1, 9.672865, 0, 13.632845)
+
+[node name="WorldBoundary" type="StaticBody3D" parent="." unique_id=245027259]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldBoundary" unique_id=1398865526]
+shape = SubResource("WorldBoundaryShape3D_1nm8r")
+
+[node name="Balls" type="Node3D" parent="." unique_id=631729965]
+transform = Transform3D(-0.34174308, 0, 0.9397934, 0, 0.99999994, 0, -0.9397934, 0, -0.34174308, 0, 3.799583, -22.717815)
+
+[node name="Ball" parent="Balls" unique_id=1228504380 instance=ExtResource("2_e2wpx")]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
+
+[node name="Ball2" parent="Balls" unique_id=666998378 instance=ExtResource("2_e2wpx")]
+transform = Transform3D(1.0000005, 0, 0, 0, 1, 0, 0, 0, 1.0000004, 1.4794358, -0.5592407, 2.974783)
+
+[node name="Ball3" parent="Balls" unique_id=119384946 instance=ExtResource("2_e2wpx")]
+transform = Transform3D(1.0000005, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000004, 3.8116608, -0.00935483, 0.04976502)
+
+[node name="Ball4" parent="Balls" unique_id=1672761619 instance=ExtResource("2_e2wpx")]
+transform = Transform3D(1.0000006, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000004, 2.272677, 1.2492778, -2.9175055)
+
+[node name="Ball5" parent="Balls" unique_id=314352088 instance=ExtResource("2_e2wpx")]
+transform = Transform3D(1.000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000004, 2.391528, 1.469218, 1.4883037)
+
+[node name="range" parent="." unique_id=92839112 instance=ExtResource("4_bsf3i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.605039, 0, 12.481684)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1586352615]
+transform = Transform3D(-0.544636, -0.4537007, 0.7053561, 0, 0.8410388, 0.5409748, -0.8386725, 0.29463434, -0.45806003, 22.734665, 19.914814, -29.95157)
+current = true

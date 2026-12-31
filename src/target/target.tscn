@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://drxn7s04j8mrw"]
 
-[ext_resource type="Script" uid="uid://ds007n6ywuhpa" path="res://resources/target/target.gd" id="1_gq8yo"]
+[ext_resource type="Script" uid="uid://ds007n6ywuhpa" path="res://src/target/target.gd" id="1_gq8yo"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_e2wpx"]
 
@@ -20,7 +20,7 @@ roughness = 0.3
 [sub_resource type="SphereMesh" id="SphereMesh_x6o33"]
 material = SubResource("StandardMaterial3D_xvwag")
 
-[node name="Target" type="RigidBody3D" unique_id=1228504380]
+[node name="Ball" type="RigidBody3D" unique_id=1228504380]
 script = ExtResource("1_gq8yo")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1878878879]
