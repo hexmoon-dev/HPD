@@ -44,7 +44,7 @@ Health is restored by pick ups, summoned NPCs or when specific conditions are me
 The option to play offline will be available in target practice mode where you can choose to play on any map by yourself or on local network.
 
 ## Development
-While the primary target for this game is multiplayer PvP, there is room for a singleplayer story-driven campaign full of set pieces. Aiming for quality over quantity, making sure that the environments feel alive in scenic locations is top priority.
+While the primary target for this game is multiplayer PvP, there is room for a singleplayer story-driven campaign full of set pieces and potentially the first thing being worked on. Aiming for quality over quantity, making sure that the environments feel alive in scenic locations is top priority.
 
 The design of this game is ideally optimized for reduced technical complexity and higher visual fidelity. It should not take long to develop the core systems of the game in contrast to the assets.
 In short, boomer shooter.

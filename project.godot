@@ -12,10 +12,13 @@ config_version=5
 
 config/name="Hollow Point Downpour"
 config/description="Prototype FPS Game made in Godot Engine."
-config/version="Pre-Alpha"
+config/version="0.0.1"
 config/tags=PackedStringArray("placeholders", "tech_demo")
 run/main_scene="uid://cxe2s6d3xayik"
 config/features=PackedStringArray("4.8", "GL Compatibility")
+run/max_fps=60
+config/icon="res://icon.png"
+config/windows_native_icon="res://icon.ico"
 
 [display]
 

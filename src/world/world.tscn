@@ -83,4 +83,3 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.605039, 0, 12.481684)
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1586352615]
 transform = Transform3D(-0.544636, -0.4537007, 0.7053561, 0, 0.8410388, 0.5409748, -0.8386725, 0.29463434, -0.45806003, 22.734665, 19.914814, -29.95157)
-current = true
